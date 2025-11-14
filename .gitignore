@@ -1,0 +1,5 @@
+bot/.env
+backend/.env
+bot/compound.json
+app/build/
+.DS_Store
